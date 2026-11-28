@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="./main.css">
+    <title>Computer Scince</title>
+</head>
+<body>
+        <header>
+            <div class="contan">
+        <div class="logo">
+            <img src="./img/WhatsApp_Image_2026-11-26_at_1.05.48_AM-removebg-preview.png" alt="">
+        </div>
+            <div class="detail">
+                <h3>Faculty of Computers & Information</h3>
+                <p>Kafr El-Sheikh University</p>
+            </div>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="Home.html"><i class="fa-solid fa-house"></i>Home</a>
+                        </li>
+                        <li>
+                            <a href="About.html"><i class="fa-solid fa-circle-info"></i>About</a>
+                        </li>
+                        <li>
+                            <a href="Contact.html"> <i class="fa-regular fa-envelope"></i>Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="bill">
+                    <i class="fa-solid fa-bell"></i>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="container">
+                <div class="heading">
+                <h1>Welcome to </h1>
+                <h1>Faculty of</h1>
+                <h2>Computer & Information</h2>
+                </div>
+                <div class="emp"></div>
+                <div class="univer">Kafr El-Sheikh University</div>
+                <p>Build your skills, achieve your goals,
+                    and be part of our tech community.</p>
+                <div class=" gstart ">
+                    <a class="start-btn" href="Login.html">Get Started<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div> 
+        </main>
+        <script>
+            document.querySelector(".start-btn").addEventListener("click", function(e) {
+    e.preventDefault();
+
+    let link = this.href;
+
+    document.body.style.transition = "opacity 0.4s";
+    document.body.style.opacity = "0";
+
+    setTimeout(() => {
+        window.location.href = link;
+    }, 400);
+});
+        </script>
+</body>
+</html>

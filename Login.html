@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="./log.css">
+    <title>Computer Scince</title>
+</head>
+<body>
+    <div class="welcome">
+            <img src="./img/Logo for login.png" alt="">
+            <div class="info">
+                <h2>Faculty of Computer & Information</h2>
+                <h3>Kafr El-sheikh University</h3>
+            </div>
+    </div>
+            <div class="container">
+                <div class="head">
+                    <h1>Login</h1>
+                    <div class="empty"></div>
+                </div>
+            <form action="home.html" method="get">
+                <div class="user">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="text" name="text" required placeholder="University ID"> 
+                </div>
+                <div class="pass">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" name="password" required placeholder="Password">
+                    <i class="fa-solid fa-eye" id="eye"></i>
+                </div>
+                    <a href="forgot-password.html" class="forgot-link">Forgot Password?</a>
+                    <div class="check">
+                        <input type="checkbox" id="rememberMe" />
+                        <label>Remember Me</label>
+                    </div>
+                    <div class="log">
+                        <a href="Home.html">Login <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="empty2"></div>
+                    <p class="register">Don't have an account? <a href="Register.html">Register here</a></p>
+                    <div class="empty3"></div>
+            </form>
+            </div>
+        </div>
+
+<script>
+    const pass = document.getElementById("password");
+    const eye = document.getElementById("eye");
+
+    eye.addEventListener("click", function() {
+
+        if (pass.type === "password") {
+            pass.type = "text";
+            eye.classList.replace("fa-eye", "fa-eye-slash");
+        } 
+        else {
+            pass.type = "password";
+            eye.classList.replace("fa-eye-slash", "fa-eye");
+        }
+
+    });
+</script>
+</body>
+
+</html>

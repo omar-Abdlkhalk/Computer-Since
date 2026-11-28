@@ -1,0 +1,202 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: url(./img/Login&Register.jpeg) no-repeat center;
+    background-size: cover;
+    height: 100vh;
+    width:100% ;
+    /* position: relative; */
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+.formal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.welcome img{
+    width: 240px;
+    margin-bottom:0px;
+    transform: translate(16px , -29px);
+}
+.welcome .info{
+    transform:translate(11px ,-80px);
+}
+.welcome .info h2{
+    font-size: 25px;
+    color: #0c2867;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 5px;
+}
+
+.welcome .info h3{
+    font-size: 20px;
+    color: #9fa9bf;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container{
+    background-color: white;
+    width: 540px;
+    height: 445px;
+    transform: translate(20px , -73px);
+    border-radius: 30px;
+}
+
+.container .head h1{
+    color:#0c2867;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 33px;
+    text-align: center;
+    margin-bottom: 2px;
+}
+.container .head .empty{
+    width: 62px;
+    height: 3.5px;
+    background-color: #0c2867;
+    position: absolute;
+    right: 237px;
+    top: 46px;
+}
+form{
+    transform: translate(0px , 11px);
+    width: 86%;
+    margin-left: 7%;
+    margin-right: 7%;
+}
+form input{
+    width: 440px;
+    margin-bottom: 12px;
+    padding: 13px;
+    border-radius: 26px;
+    border: 1px solid #ccc;
+    background-color: #E8EEF8;
+}
+
+.pass {
+    position: relative;
+}
+.pass #eye{
+    position: absolute;
+    right: 26px;
+    top: 38%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.cpass{
+    position: relative;
+}
+.cpass #eyee{
+    position: absolute;
+    right: 26px;
+    top: 38%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.user, .pass ,.id ,.mail ,.cpass {
+    position: relative;
+    /* width: 416px; */
+}
+.user i, .pass #lockk , .cpass #lock , .mail i , .id i{
+    position: absolute;
+    left: 34px;
+    top: 38%;
+    transform: translateY(-50%);
+    color:#0c2867 ;
+    font-size: 23px;
+}
+.user input ,.pass input ,.cpass input ,.id input ,.mail input{
+    padding-left: 60px;
+    font-size: 16px;
+}
+
+.user input:focus{
+    border: 1.2px solid rgb(80, 77, 77);
+}
+.pass input:focus{
+    border: 1.2px solid rgb(80, 77, 77);
+}
+.cpass input:focus{
+    border: 1.2px solid rgb(80, 77, 77);
+}
+.id input:focus{
+    border: 1.2px solid rgb(80, 77, 77);
+}
+.mail input:focus{
+    border: 1.2px solid rgb(80, 77, 77);
+}
+
+.register{
+    margin-bottom: 12px;
+    background-color: #0c2867;
+    color: white;
+    width: 440px;
+    height: 50px;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 18px;
+    position: relative;
+    transform: translate(12px ,8px);
+    transition: 1s;
+}
+.register a {
+    color:white;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    position: absolute;
+    top: -24%;
+    left: 28%;
+    transform: translate(50% ,50%);
+    cursor: pointer;
+}
+.register a i{
+    margin-left: 12px;
+    position: absolute;
+    top: 8px;
+}
+.register:hover{
+    transform:translate(12px ,0px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.log{
+    text-align: center;
+    font-size: 18px;
+    /* position: relative; */
+}
+.log a{
+    margin-left: 4px;
+    font-weight: 500px;
+    font-size: 20px;
+    transition: 0.8s;
+}
+.log a:hover{
+    text-decoration: none;
+    color: rgb(11, 116, 236);
+}
+.empty2{
+    background-color: rgb(233 229 229);
+    width: 75px;
+    height: 2px;
+    transform: translate(11px , 15px);
+}
+
+.empty3{
+background-color: rgb(233 229 229);
+    width: 71px;
+    height: 2px;
+    transform: translate(378px , -9px);
+}
+
+

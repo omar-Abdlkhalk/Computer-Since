@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="./Register.css">
+    <title>Computer Scince</title>
+</head>
+<body>
+    <div class="formal">
+    <div class="welcome">
+            <img src="./img/Logo for login.png" alt="">
+            <div class="info">
+                <h2>Faculty of Computer & Information</h2>
+                <h3>Kafr El-sheikh University</h3>
+            </div>
+    </div>
+                <div class="container">
+                <div class="head">
+                    <h1>Register</h1>
+                    <div class="empty"></div>
+                </div>
+            <form action="home.html" method="get">
+                <div class="user">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="fullname" name="fullname"  placeholder="Full Name" required>
+                </div>
+                <div class="id">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <input type="text" id="university_id" name="university_id" placeholder="University ID" required>
+                </div>
+                <div class="mail">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="email" name="email" placeholder="Email Address" required>
+                </div>
+                <div class="pass">
+                    <i class="fa-solid fa-lock" id="lockk"></i>
+                    <input type="password" id="password" name="password" placeholder="Password" required>
+                    <i class="fa-solid fa-eye" id="eye"></i>
+                </div>
+                <div class="cpass">
+                    <i class="fa-solid fa-lock" id="lock"></i>
+                    <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm Password" required>
+                    <i class="fa-solid fa-eye" id="eyee"></i>
+                </div>
+                <div class="register">
+                    <a href="Home.html">Register 
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="log">
+                    <div class="empty2"></div>
+                    <p>Already have an account? <a href="Login.html">Login here</a></p>
+                    <div class="empty3"></div>
+                </div>
+            </form>
+    </div>
+    </div>
+    <script>
+    const pass = document.getElementById("password");
+    const eye = document.getElementById("eye");
+    eye.addEventListener("click", function() {
+        if (pass.type === "password") {
+            pass.type = "text";
+            eye.classList.replace("fa-eye", "fa-eye-slash");
+        } 
+        else {
+            pass.type = "password";
+            eye.classList.replace("fa-eye-slash", "fa-eye");
+        }
+    });
+
+        const cpass = document.getElementById("password");
+    const eyee = document.getElementById("eyee");
+    eyee.addEventListener("click", function() {
+        if (cpass.type === "password") {
+            cpass.type = "text";
+            eyee.classList.replace("fa-eye", "fa-eye-slash");
+        } 
+        else {
+            cpass.type = "password";
+            eyee.classList.replace("fa-eye-slash", "fa-eye");
+        }
+    });
+</script>
+</body>
+
+</html>

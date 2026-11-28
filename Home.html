@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="./all.css">
+    <title>Computer Scince</title>
+</head>
+<body>
+    <div class="home-bage">
+    <header>
+        <div class="contan">
+            <div class="logo">
+                <img src="./img/WhatsApp_Image_2026-11-26_at_1.05.48_AM-removebg-preview.png" alt="logo" width="100px">
+            </div>
+            <div class="detail">
+                <h3>Faculty of Computers & Information</h3>
+                <p>Kafr El-Sheikh University</p>
+            </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="Home.html"><i class="fa-solid fa-house"></i>Home</a>
+                    </li>
+                    <li>
+                        <a href="About.html"><i class="fa-solid fa-cube"></i></i>About</a>
+                    </li>
+                    <li>
+                        <a href="Services.html"> <i class="fa-solid fa-grip"></i>Services</a>
+                    </li>
+                    <li>
+                        <a href="New.html"><i class="fa-solid fa-newspaper"></i>New</a>
+                    </li>
+                    <li>
+                        <a href="Contact.html"> <i class="fa-solid fa-headset"></i>Contact</a>
+                    </li>
+                </ul>
+            </nav>
+<div class="user-menu">
+
+    <div class="user-icon">
+        <i class="fa-solid fa-user" id="user"></i>
+
+        <a href="#" onclick="toggleMenu(event)">
+            <i class="fa-solid fa-angle-down" id="Arr"></i>
+        </a>
+    </div>
+
+    <div class="dropdown" id="dropdownMenu">
+        <a href="login.html">Login</a>
+        <a href="register.html">Sign Up</a>
+    </div>
+
+</div>
+</div>
+    </header>
+    <main>
+        <div class="container">
+                <div class="heading">
+                    <h1 class="fac-1">Welcome to </h1>
+                    <h1 class="fac-2">Faculty of</h1>
+                    <h2>Computer & Information</h2>
+                    <div class="empty-2"></div>
+                </div>
+                <div class="univer">Kafr El-Sheikh University</div>
+                <p class="tail">Build your skills, achieve your goals,<br>
+                and be part of our tech community.</p>
+                <div class=" gstart ">
+                    <a class="start-btn" href="#">Explore Faculty<i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+    </div>
+                <div class="shad">
+                    <!-- <i class="fa-solid fa-code"></i>
+                    <i class="fa-solid fa-database"></i>
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <i class="fa-solid fa-microchip"></i> -->
+                    <img src="./img/home-1.png" alt="" >
+    </div>
+        <div class="container-2">
+            <div class="item">
+                <i class="fa-solid fa-graduation-cap" id="ix"></i>
+                <div class="detailss">
+                    <h3>Academic Programs</h3>
+                    <p>Explore our programs</p>
+                </div>
+                <a href=""><i class="fa-solid fa-circle-arrow-right" id="ar"></i></a>
+            </div>
+            <div class="item">
+                <i class="fa-regular fa-calendar-days" id="ix"></i>
+                <div class="detailss">
+                    <h3>Exams & Schedules</h3>
+                    <p>Check exams dates</p>
+                </div>
+                <a href=""><i class="fa-solid fa-circle-arrow-right" id="ar"></i></a>
+            </div>
+            <div class="item">
+                <i class="fa-solid fa-rectangle-list" id="ix"></i>
+                <div class="detailss">
+                    <h3>Latest News</h3>
+                    <p>Stay updated</p>
+                </div> 
+                <a href="New.html"><i class="fa-solid fa-circle-arrow-right" id="ar"></i></a>
+            </div>
+            <div class="item">
+                <i class="fa-solid fa-users" id="ix"></i>
+                <div class="detailss">
+                    <h3>Student Activities</h3>
+                    <p>Join our activities</p>
+                </div>
+                <a href=""><i class="fa-solid fa-circle-arrow-right" id="ar"></i></a>
+            </div>
+        </div>
+            <div class="container-3">
+                <div class="con-1">
+                <div class="content-1">
+                    <div class="fav">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <h3>Latest News</h3>
+                    </div>
+                    <img src="./img/home-2.jpeg" alt="" width="100px">
+                </div>
+                    <div class="content-2">
+                    <div class="univerr">New Academic Year 2026/2027</div>
+                        <p id="ta">We are excited to welcome our students <br> for a new academic year full of opportunities <br> 
+                            <i class="fa-solid fa-calendar-days"></i>  Nov 26, 2026
+                        </p>
+                    </div>
+                    <div class="links">
+                        <a href="#">View All News</a>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                    </div>
+                <div class="con-2">
+                    <div class="detil">
+                        <div class="iconn">
+                            <i class="fa-solid fa-trophy"></i>
+                            <h2>Our Vision</h2>
+                        </div>
+                <p>To be a leading faculty in education,<br> research and innovation in the field <br> of computer and information.</p>
+                    </div>
+                <div class="img">
+                    <img src="./img/bullsery.png" alt="">
+                </div>
+                </div>
+            </div>
+    </main>
+    </div>
+    <script>
+let menu = document.getElementById("dropdownMenu");
+let userMenu = document.querySelector(".user-menu");
+
+function toggleMenu(event) {
+    event.preventDefault();
+    event.stopPropagation();
+
+    menu.style.display =
+        menu.style.display === "block" ? "none" : "block";
+}
+
+document.addEventListener("click", function(event) {
+    if (!userMenu.contains(event.target)) {
+        menu.style.display = "none";
+    }
+});
+    </script>
+</body>
+
+</html>
